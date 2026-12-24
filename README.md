@@ -12,7 +12,7 @@
 
 </div>
 
----
+<img width="100%" src="./assets/flow-divider.svg" alt="" />
 
 ## 01 / SELECTED PROJECTS
 
@@ -75,17 +75,19 @@ A project exploring serverless endpoints, file upload/download flows, and object
 </tr>
 </table>
 
+<img width="100%" src="./assets/flow-divider.svg" alt="" />
+
 ## 02 / ENGINEERING TOOLKIT
 
 <table>
 <tr>
 <td width="58%" valign="top">
 
-### What I'm about
+### Engineering focus
 
 I'm Aditya — a computer science student focused on building practical software across **data engineering, financial analytics, algorithms, and cloud systems**.
 
-I care about the whole engineering loop: understand the problem, make the design legible, build the solution, test the assumptions, and document the trade-offs.
+My approach: understand the problem, build a clear solution, test assumptions and document trade-offs.
 
 - 🧩 **Problem solving** — algorithms, data structures, route optimization
 - 📊 **Data systems** — ETL, SQL, analytics, dashboards
@@ -121,6 +123,8 @@ I care about the whole engineering loop: understand the problem, make the design
 </tr>
 </table>
 
+<img width="100%" src="./assets/flow-divider.svg" alt="" />
+
 ## 03 / MOMENTUM & ACTIVITY
 
 <div align="center">
@@ -134,9 +138,13 @@ I care about the whole engineering loop: understand the problem, make the design
 
 <img width="95%" src="https://streak-stats.demolab.com?user=rockstar1234jd&hide_border=true&background=031B2E&ring=5EEAD4&fire=38BDF8&currStreakLabel=5EEAD4&sideLabels=D9F4F5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=7BA9BD" alt="GitHub contribution streak" />
 
+<a href="https://github.com/rockstar1234jd?tab=overview"><img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rockstar1234jd&amp;bg_color=031B2E&amp;color=99F6E4&amp;line=22D3EE&amp;point=F8FAFC&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Current" alt="GitHub contribution activity graph" /></a>
+
 <sub>Activity cards are provided by third-party services and may occasionally be rate-limited or unavailable.</sub>
 
 </div>
+
+<img width="100%" src="./assets/flow-divider.svg" alt="" />
 
 ## 04 / FIND ME
 
