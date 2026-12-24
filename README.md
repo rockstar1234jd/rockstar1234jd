@@ -1,8 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/ascii-portrait.svg" alt="Animated ASCII portrait of Aditya Kumar Sah" />
-
-<sub> LIVING ASCII / <a href="https://github.com/rockstar1234jd/rockstar1234jd/blob/main/docs/ascii-portrait.html">Interactive portrait source</a></sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:031B2E,35:075985,70:0891B2,100:5EEAD4&height=230&section=header&text=ADITYA%20KUMAR%20SAH&fontSize=40&fontColor=F8FAFC&fontAlignY=36&desc=SWIM%20%E2%80%A2%20CODE%20%E2%80%A2%20REPEAT&descAlignY=58&descSize=14&animation=twinkling" alt="Aditya Kumar Sah — Software, Data, Systems" />
 
 <a href="https://github.com/rockstar1234jd"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=600&lines=Swim.+Code.+Repeat.;Turning+curiosity+into+working+software;Data+pipelines+%7C+FinTech+%7C+Developer+tools;Build.+Measure.+Learn.+Repeat." alt="Turning curiosity into working software" /></a>
 
