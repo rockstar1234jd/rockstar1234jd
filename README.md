@@ -140,6 +140,15 @@ My approach: understand the problem, build a clear solution, test assumptions an
 
 <a href="https://github.com/rockstar1234jd?tab=overview"><img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rockstar1234jd&amp;bg_color=031B2E&amp;color=99F6E4&amp;line=22D3EE&amp;point=F8FAFC&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Current" alt="GitHub contribution activity graph" /></a>
 
+
+### Contribution Arcade
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rockstar1234jd/rockstar1234jd/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rockstar1234jd/rockstar1234jd/output/pacman-contribution-graph.svg">
+  <img width="100%" alt="Pac-Man animated GitHub contribution graph" src="https://raw.githubusercontent.com/rockstar1234jd/rockstar1234jd/output/pacman-contribution-graph.svg">
+</picture>
+
 <sub>Activity cards are provided by third-party services and may occasionally be rate-limited or unavailable.</sub>
 
 </div>
