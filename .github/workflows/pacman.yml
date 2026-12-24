@@ -3,16 +3,22 @@ on:
   schedule:
     - cron: '23 2 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
 permissions:
   contents: write
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - uses: abozanona/pacman-contribution-graph@main
+      - name: Generate SVGs
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-      - uses: crazy-max/ghaction-github-pages@v4
+          games: 'pacman'
+      - name: Publish SVGs
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
