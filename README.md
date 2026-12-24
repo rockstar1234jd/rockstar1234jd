@@ -1,8 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:031B2E,35:075985,70:0891B2,100:5EEAD4&height=230&section=header&text=ADITYA%20KUMAR%20SAH&fontSize=40&fontColor=F8FAFC&fontAlignY=36&desc=SWIM%20%E2%80%A2%20CODE%20%E2%80%A2%20REPEAT&descAlignY=58&descSize=14&animation=twinkling" alt="Aditya Kumar Sah — Software, Data, Systems" />
-
-<a href="https://github.com/rockstar1234jd"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=600&lines=Swim.+Code.+Repeat.;Turning+curiosity+into+working+software;Data+pipelines+%7C+FinTech+%7C+Developer+tools;Build.+Measure.+Learn.+Repeat." alt="Turning curiosity into working software" /></a>
+<img width="100%" src="./assets/flow-header.svg" alt="Aditya Kumar Sah — Swim, Code, Repeat" />
 
 <p>
   <a href="https://github.com/rockstar1234jd?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-06263A?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="Explore repositories" /></a>
@@ -10,61 +8,13 @@
 </p>
 
 **Student developer · Software engineering · Data & FinTech**  
-*Calm under pressure. Consistent by design. Always moving forward.*
-
-*I like turning messy problems into clear systems, useful tools, and work other people can understand.*
+*I build practical software across data engineering, financial analytics and cloud systems.*
 
 </div>
 
 ---
 
-## 01 / FIND YOUR FLOW
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### What I'm about
-
-I'm Aditya — a computer science student focused on building practical software across **data engineering, financial analytics, algorithms, and cloud systems**.
-
-I care about the whole engineering loop: understand the problem, make the design legible, build the solution, test the assumptions, and document the trade-offs.
-
-- 🧩 **Problem solving** — algorithms, data structures, route optimization
-- 📊 **Data systems** — ETL, SQL, analytics, dashboards
-- 💹 **FinTech** — financial metrics, peer analysis, valuation exploration
-- ☁️ **Cloud & software** — APIs, web apps, serverless fundamentals
-- 🔍 **Engineering habits** — reproducible setup, testing, useful documentation
-
-</td>
-<td width="42%" valign="top">
-
-### Current toolkit
-
-**LANGUAGES & DATA**
-
-![Python](https://img.shields.io/badge/Python-0B3448?style=flat-square&logo=python&logoColor=5EEAD4)
-![Java](https://img.shields.io/badge/Java-0B3448?style=flat-square&logo=openjdk&logoColor=5EEAD4)
-![SQL](https://img.shields.io/badge/SQL-0B3448?style=flat-square&logo=postgresql&logoColor=5EEAD4)
-
-**APPLICATIONS**
-
-![React](https://img.shields.io/badge/React-0B3448?style=flat-square&logo=react&logoColor=5EEAD4)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0B3448?style=flat-square&logo=springboot&logoColor=99F6E4)
-![FastAPI](https://img.shields.io/badge/FastAPI-0B3448?style=flat-square&logo=fastapi&logoColor=99F6E4)
-
-**DATA & CLOUD**
-
-![Pandas](https://img.shields.io/badge/Pandas-0B3448?style=flat-square&logo=pandas&logoColor=38BDF8)
-![SQLite](https://img.shields.io/badge/SQLite-0B3448?style=flat-square&logo=sqlite&logoColor=5EEAD4)
-![AWS](https://img.shields.io/badge/AWS-0B3448?style=flat-square&logo=amazonaws&logoColor=7DD3FC)
-![Git](https://img.shields.io/badge/Git-0B3448?style=flat-square&logo=git&logoColor=67E8F9)
-
-</td>
-</tr>
-</table>
-
-## 02 / BUILT IN LANES
+## 01 / SELECTED PROJECTS
 
 <table>
 <tr>
@@ -125,25 +75,55 @@ A project exploring serverless endpoints, file upload/download flows, and object
 </tr>
 </table>
 
-## 03 / TRAIN · BUILD · IMPROVE
+## 02 / ENGINEERING TOOLKIT
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### What I'm about
+
+I'm Aditya — a computer science student focused on building practical software across **data engineering, financial analytics, algorithms, and cloud systems**.
+
+I care about the whole engineering loop: understand the problem, make the design legible, build the solution, test the assumptions, and document the trade-offs.
+
+- 🧩 **Problem solving** — algorithms, data structures, route optimization
+- 📊 **Data systems** — ETL, SQL, analytics, dashboards
+- 💹 **FinTech** — financial metrics, peer analysis, valuation exploration
+- ☁️ **Cloud & software** — APIs, web apps, serverless fundamentals
+- 🔍 **Engineering habits** — reproducible setup, testing, useful documentation
+
+</td>
+<td width="42%" valign="top">
+
+### Current toolkit
+
+**LANGUAGES & DATA**
+
+![Python](https://img.shields.io/badge/Python-0B3448?style=flat-square&logo=python&logoColor=5EEAD4)
+![Java](https://img.shields.io/badge/Java-0B3448?style=flat-square&logo=openjdk&logoColor=5EEAD4)
+![SQL](https://img.shields.io/badge/SQL-0B3448?style=flat-square&logo=postgresql&logoColor=5EEAD4)
+
+**APPLICATIONS**
+
+![React](https://img.shields.io/badge/React-0B3448?style=flat-square&logo=react&logoColor=5EEAD4)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0B3448?style=flat-square&logo=springboot&logoColor=99F6E4)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B3448?style=flat-square&logo=fastapi&logoColor=99F6E4)
+
+**DATA & CLOUD**
+
+![Pandas](https://img.shields.io/badge/Pandas-0B3448?style=flat-square&logo=pandas&logoColor=38BDF8)
+![SQLite](https://img.shields.io/badge/SQLite-0B3448?style=flat-square&logo=sqlite&logoColor=5EEAD4)
+![AWS](https://img.shields.io/badge/AWS-0B3448?style=flat-square&logo=amazonaws&logoColor=7DD3FC)
+![Git](https://img.shields.io/badge/Git-0B3448?style=flat-square&logo=git&logoColor=67E8F9)
+
+</td>
+</tr>
+</table>
+
+## 03 / MOMENTUM & ACTIVITY
 
 <div align="center">
-
-| **01 — UNDERSTAND** | **02 — BUILD** | **03 — VERIFY** | **04 — SHARE** |
-|:---:|:---:|:---:|:---:|
-| Find the real problem | Keep the design clear | Test assumptions | Document the trade-offs |
-
-</div>
-
-- Prefer **working, explainable projects** over buzzword-heavy descriptions.
-- Aim for **reproducible workflows** with setup steps that another developer can follow.
-- Keep improving through **feedback, experiments, and consistent practice**.
-
-## 04 / MOMENTUM & ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:031B2E,50:075985,100:5EEAD4&height=65&section=header&animation=twinkling" alt="" />
 
 <a href="https://github.com/rockstar1234jd">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=rockstar1234jd&show_icons=true&hide_border=true&bg_color=031B2E&title_color=5EEAD4&text_color=D9F4F5&icon_color=38BDF8&rank_icon=github" alt="GitHub profile statistics" />
@@ -158,7 +138,7 @@ A project exploring serverless endpoints, file upload/download flows, and object
 
 </div>
 
-## 05 / FIND ME
+## 04 / FIND ME
 
 <div align="center">
 
